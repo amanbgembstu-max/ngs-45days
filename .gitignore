@@ -1,0 +1,13 @@
+.DS_Store
+data/
+results/
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.fa
+*.fa.gz
+*.fna.gz
+.ipynb_checkpoints/
+__pycache__/
